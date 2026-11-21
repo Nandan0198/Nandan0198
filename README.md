@@ -1,3 +1,11 @@
+<p align="center"><img src="cards/hero.svg" width="100%" alt="Nandan Kumar - Java backend developer · Spring Boot · REST APIs · DSA"></p>
+<p align="center"><a href="https://github.com/Nandan0198?tab=repositories"><img src="cards/tile-github.svg" width="32.5%" alt="Repositories"></a> <a href="https://leetcode.com/u/xj5e5W8GfN/"><img src="cards/tile-leetcode.svg" width="32.5%" alt="LeetCode"></a> <a href="https://www.linkedin.com/in/nandan-kumar-37853b30a"><img src="cards/tile-linkedin.svg" width="32.5%" alt="LinkedIn"></a></p>
+<p align="center"><img src="cards/chart.svg" width="100%" alt="Contributions per month, streak, active days and busiest day"></p>
+<p align="center"><a href="https://github.com/Nandan0198/Chatting-Application-Java-Project-Java-Swing-Socket-Programming"><img src="cards/repo-1.svg" width="100%" alt="Chatting-Application"></a></p>
+<p align="center"><a href="https://github.com/Nandan0198/url-flow-simulation"><img src="cards/repo-2.svg" width="100%" alt="url-flow-simulation"></a></p>
+<p align="center"><a href="https://github.com/Nandan0198/Remote-Machine-Testing-Using-Selenium"><img src="cards/repo-3.svg" width="100%" alt="Remote-Machine-Testing"></a></p>
+<p align="center"><img src="cards/graph.svg" width="100%" alt="Contribution graph"></p>
+
 # 👨‍💻 Hi there! I'm Nandan 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=003fef&width=435&lines=Software+Developer;Competitive+Programmer;C%2FC%2B%2B+%7C+Java+Enthusiast;Building+Scalable+Solutions)](https://git.io/typing-svg)
