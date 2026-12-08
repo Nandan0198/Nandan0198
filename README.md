@@ -1,193 +1,132 @@
-# 👨‍💻 Hi there! I'm Nandan 
+# 👋 Hey, I'm Nandan!
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=003fef&width=435&lines=Software+Developer;Competitive+Programmer;C%2FC%2B%2B+%7C+Java+Enthusiast;Building+Scalable+Solutions)](https://git.io/typing-svg)
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Problem+Solver+%7C+DSA+Enthusiast;C%2B%2B+%7C+Java+Developer;Building+Scalable+Backend+Systems](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Software+Developer;Problem+Solver+%7C+DSA+Enthusiast;C%2B%2B+%7C+Java+Developer;Building+Scalable+Backend+Systems)" alt="Typing SVG" />
+\</p>
 
-### 🚀 Building the future, one commit at a time
-
-I'm a passionate developer based in Gurugram, deeply interested in the world of C/C++, Data Structures & Algorithms, and Java. My journey in tech is driven by a constant desire to learn, build robust systems, and contribute to digital growth.
-
----
-
-## 🎯 Current Focus
-
-- 🔭 Working on: **Optimizing algorithm solutions for competitive programming** <!-- TODO: Add your current main project -->
-- 🌱 Learning: **Advanced Java Concurrency & Spring Boot** <!-- TODO: Add what you're currently learning -->
-- 👯 Looking to collaborate on: **Open-source projects related to DSA or backend development**
-- 💬 Ask me about: **Data Structures, Algorithms, C/C++ Performance Optimization, Object-Oriented Design** <!-- TODO: Add your areas of expertise -->
-- ⚡ Fun fact: **I love solving complex puzzles in my free time, which often feels like debugging code!** <!-- TODO: Add a fun fact -->
+\<p align="center">
+&#x20; \<a href="[https://github.com/Nandan0198](https://github.com/Nandan0198)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Nandan0198&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Nandan0198\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## 📊 Performance Metrics
+## 🚀 About Me
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nandan0198&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan0198&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
+I'm a passionate developer based in **Gurugram, India**, interested in building efficient, scalable, and reliable software solutions.
 
-### 🏆 GitHub Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Nandan0198&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&row=2&column=3"/>
-</p>
+I enjoy solving challenging problems, exploring backend technologies, and continuously improving my programming skills.
 
-### 📈 Contribution Activity
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nandan0198&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
+- 💻 Interested in Software Development and Backend Engineering.
+- 🧠 Passionate about Data Structures & Algorithms.
+- ☕ Working with C++, Java, and Python.
+- 🌱 Exploring Spring Boot, Java Concurrency, and System Design.
+- 🔍 Interested in Cloud Computing, DevOps, and Scalable Systems.
+- 🤝 Open to collaborating on interesting development and open-source projects.
 
-### 🔥 Streak Statistics
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nandan0198&theme=tokyonight&hide_border=true"/>
-</p>
-
-### 📅 Contribution Calendar
-<img src="https://ghchart.rshah.org/409ba5/Nandan0198" alt="Contribution Calendar" width="100%"/>
-
-### ⚡ Recent Activity
-<!--START_SECTION:activity-->
-<!--
-**Nandan0198** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!--END_SECTION:activity-->
+**My philosophy:** Learn continuously. Build consistently. Improve every day.
 
 ---
 
-## 🛠️ Technology Stack Mastery
+## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+### Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python](https://skillicons.dev/icons?i=c,cpp,java,python)" />
+\</p>
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+### Backend Development
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven,hibernate](https://skillicons.dev/icons?i=spring,maven,hibernate)" />
+\</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-<!-- TODO: Add/remove languages based on your actual skills -->
+### Databases
 
-### 🚀 Frameworks & Libraries
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgresql,mongodb](https://skillicons.dev/icons?i=mysql,postgresql,mongodb)" />
+\</p>
 
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+### Tools & Technologies
 
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-
-![Mockito](https://img.shields.io/badge/Mockito-800000?style=for-the-badge&logo=mockito&logoColor=white)
-<!-- TODO: Add your actual frameworks -->
-
-### 🗄️ Databases & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-<!-- TODO: Add your databases and tools -->
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,postman,docker,linux](https://skillicons.dev/icons?i=git,github,vscode,idea,postman,docker,linux)" />
+\</p>
 
 ---
 
-## 🏗️ Repository Analytics & Contribution Highlights
+## 📊 GitHub Analytics
 
-<div align="center">
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Nandan0198&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Nandan0198\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan0198&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nandan0198\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-### 🌟 [DSA-Solutions](https://github.com/Nandan0198/DSA-Solutions) <!-- TODO: Replace with actual project -->
+### 🔥 Contribution Streak
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Nandan0198&repo=DSA-Solutions&theme=tokyonight)](https://github.com/Nandan0198/DSA-Solutions)
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Nandan0198&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Nandan0198\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-**Tech Stack:** C++ • Java • Python • Data Structures
-**Status:** 🚀 Constantly Expanding | ⭐ 10+ Stars | 🍴 5+ Forks
-*A comprehensive collection of optimized solutions for various Data Structures and Algorithms problems.*
+### 📈 Contribution Graph
 
----
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Nandan0198&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Nandan0198\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" /> \</p>
 
-### 🔥 [Java-Backend-API](https://github.com/Nandan0198/Java-Backend-API) <!-- TODO: Replace with actual project -->
+### 🏆 GitHub Trophies
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Nandan0198&repo=Java-Backend-API&theme=tokyonight)](https://github.com/Nandan0198/Java-Backend-API)
-
-**Tech Stack:** Java • Spring Boot • MySQL • RESTful API
-**Status:** 🚧 In Development | ⭐ 5+ Stars | 🍴 2+ Forks
-*A scalable backend API built with Spring Boot, demonstrating robust design patterns and database integration.*
-
----
-
-### ⚡ [Competitive-Programming-Templates](https://github.com/Nandan0198/Competitive-Programming-Templates) <!-- TODO: Replace with actual project -->
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=Nandan0198&repo=Competitive-Programming-Templates&theme=tokyonight)](https://github.com/Nandan0198/Competitive-Programming-Templates)
-
-**Tech Stack:** C++ • Fast I/O • STL
-**Status:** ✅ Complete & Maintained | ⭐ 8+ Stars | 🍴 3+ Forks
-*My personal boilerplate and templates for competitive programming, designed for efficiency and speed.*
-
-</div>
-
-## 🎓 Certifications & Achievements
-<!-- TODO: Add your certifications, courses, achievements -->
-- 🏆 **DSA Master** - [Platform Name] (e.g., LeetCode, HackerRank)
-- 📜 **Java Programming Specialization** - Coursera
-- 🥇 **Competitive Programming Rank** - (e.g., Top 1% on Codeforces/CodeChef)
-
-## 🎯 My Goals
-
-- 🚀 Contribute to 5+ new open source projects this year
-- 📚 Master system design principles for scalable applications
-- 🌟 Grow my GitHub presence and connect with more developers
-- 📝 Write a technical article on an interesting DSA problem
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=Nandan0198&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Nandan0198\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%" />
+\</p>
 
 ---
 
-## 🌐 Contact & Support Hub
+## 💻 Featured Projects
 
-<div align="center">
+### 🔹 DSA Solutions
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_PROFILE) <!-- TODO: Add your LinkedIn -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yourportfolio.com) <!-- TODO: Add your portfolio -->
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com) <!-- TODO: Add your email -->
+A collection of Data Structures and Algorithms implementations and problem-solving approaches.
 
-### 📱 Social Presence
-
-[![GitHub followers](https://img.shields.io/github/followers/Nandan0198?style=social)](https://github.com/Nandan0198)
-
-</div>
+**Technologies:** C++ | Java | Python | DSA
 
 ---
 
-## ☕ Support My Work
+### 🔹 More Projects Coming Soon
 
-If you found my projects helpful or learned something from my code, consider supporting my work:
+I'm continuously working on projects involving backend development, database management, software engineering, and scalable applications.
 
-<div align="center">
+Explore my repositories:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/YOUR_USERNAME) <!-- TODO: Replace YOUR_USERNAME with your Buy Me A Coffee username -->
 
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/YOUR_USERNAME) <!-- TODO: Replace YOUR_USERNAME with your Ko-fi username -->
-
-[![Sponsor](https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/Nandan0198) <!-- TODO: Replace YOUR_USERNAME with your GitHub username -->
-
-</div>
-
-<div align="center">
-  <sub>💡 <i>Every contribution, no matter how small, helps me maintain and improve my open source projects!</i></sub>
-</div>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nandan0198&color=blueviolet&style=for-the-badge&label=Profile+Views"/>
+## 🎯 Current Learning Goals
 
-  ### 🚀 "Code is poetry, and every commit tells a story"
+- 📚 Strengthening Data Structures and Algorithms.
+- ☕ Deepening my knowledge of Java and Spring Boot.
+- 🏗️ Learning System Design and Software Architecture.
+- ☁️ Exploring Cloud Computing and DevOps.
+- 🌍 Contributing to open-source projects.
+- 🚀 Building production-ready backend applications.
 
-  <sub>⭐ Feel free to star any repositories you find interesting!</sub>
-</div>
+---
 
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, sharing knowledge, and exploring exciting opportunities.
+
+\<p align="center">   \<a href="[https://github.com/Nandan0198](https://github.com/Nandan0198)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/YOUR_LINKEDIN_PROFILE](https://linkedin.com/in/YOUR_LINKEDIN_PROFILE)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL\@example.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Great software is built through curiosity, consistency, and continuous improvement."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ If you find something interesting in my repositories, consider giving it a star!
+\</p>
